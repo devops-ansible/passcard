@@ -14,4 +14,4 @@ A running instance of this tool can be found at [passcard.dev-ops.fk.ms](https:/
 
 ## last built
 
-2026-11-24 11:33:33
+2026-12-01 18:01:59
